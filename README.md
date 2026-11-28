@@ -21,7 +21,7 @@ I build `pocket-ui`, a cozy frontend with its own player for retro handhelds, an
 
 ### 🎮 [`pocket-ui`](https://pocketui.xyz)
 
-<a href="https://pocketui.xyz"><img src="https://raw.githubusercontent.com/robbyczgw-cla/pocket-ui/main/docs/media/hero.webp" alt="The pocket-ui shelf: Advance Wars ready to continue, the last games as cases and every console as a spine" width="560"></a>
+<a href="https://pocketui.xyz"><img src="assets/pocket-ui-shelf-080.webp" alt="The pocket-ui shelf on the TrimUI Brick: Super Nintendo games with their real spines from ScreenScraper, Breath of Fire II picked out with its big cover on top" width="560"></a>
 
 **A cozy frontend with its own player for retro handhelds.** Free and open source (GPLv2, Rust), no account, no ads, no tracking.
 

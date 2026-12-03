@@ -29,7 +29,7 @@ I build `pocket-ui`, a cozy frontend with its own player for retro handhelds, an
 - **20+ handhelds and Android.** Anbernic (RG35XX, RG28XX, RG34XX, RG40XX, RG CubeXX, RG-SP), Retroid Pocket (Mini V2; 5, Flip 2, 6 and Nova as a beta), AYN Odin 2 (Mini, Odin 2, Portal), TrimUI Brick from a card of its own, no flashing (Smart Pro and Brick Pro experimental), the R36S as a beta, dArkOS handhelds through Ports, and an app for Android handhelds.
 - **Easy to live with.** Send games from your phone with a QR code; updates come over Wi-Fi in Settings and leave your games and saves alone. New since 0.4: consoles switch on like the real hardware, with recorded cartridge clicks and CRT hum; Pocket Sync copies saves from one handheld to another without a PC or cloud; RomM as a game source; faster DS with DSperate; the same HOME shortcuts inside RetroArch; Korean menus. Try it in the [browser demo](https://pocketui.xyz/try).
 
-→ [pocketui.xyz](https://pocketui.xyz) · [pocket-ui](https://github.com/robbyczgw-cla/pocket-ui) · [demo](https://pocketui.xyz/try) · [0.7.2 release](https://github.com/robbyczgw-cla/pocket-ui/releases/tag/v0.7.2)
+→ [pocketui.xyz](https://pocketui.xyz) · [pocket-ui](https://github.com/robbyczgw-cla/pocket-ui) · [demo](https://pocketui.xyz/try) · [0.8.2 release](https://github.com/robbyczgw-cla/pocket-ui/releases/tag/v0.8.2)
 
 ### 🧩 [Hermes](https://github.com/NousResearch/hermes-agent)
 

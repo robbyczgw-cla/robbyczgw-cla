@@ -11,9 +11,9 @@
   <a href="mailto:robby@robbyczesany.com"><img alt="robby@robbyczesany.com" src="https://img.shields.io/badge/robby@robbyczesany.com-090d0c?style=flat-square"></a>
 </p>
 
-| **452★** | **94k+** | **20+** |
+| **453★** | **95k+** | **20+** |
 | :-- | :-- | :-- |
-| web-search-plus for Hermes (2026-12-03) | ClawHub skill downloads (2026-11-26) | handhelds supported by `pocket-ui`, plus Android (2026-11-26) |
+| web-search-plus for Hermes (2026-12-09) | ClawHub skill downloads (2026-12-09) | handhelds supported by `pocket-ui`, plus Android (2026-12-09) |
 
 I build `pocket-ui`, a cozy frontend with its own player for retro handhelds, and tools for [Hermes Agent](https://github.com/NousResearch/hermes-agent): Web Search Plus, the HUI+ app and HUI+ Cards. Plus Activity+, which tells you what your Mac and phone are really doing.
 
@@ -26,10 +26,10 @@ I build `pocket-ui`, a cozy frontend with its own player for retro handhelds, an
 **A cozy frontend with its own player for retro handhelds.** Free and open source (GPLv2, Rust), no account, no ads, only an anonymous device count you can switch off.
 
 - **Every game in its real box.** One shelf, press A and you are playing, right where you left off. One pause menu from Game Boy to GameCube, with saves that come with pictures.
-- **20+ handhelds and Android.** Anbernic (RG35XX, RG28XX, RG34XX, RG40XX, RG CubeXX, RG-SP), Retroid Pocket (Mini V2; 5, Flip 2, 6 and Nova as a beta), AYN Odin 2 (Mini, Odin 2, Portal), TrimUI Brick from a card of its own, no flashing (Smart Pro and Brick Pro experimental), the R36S as a beta, dArkOS handhelds through Ports, and an app for Android handhelds.
-- **Easy to live with.** Send games from your phone with a QR code; updates come over Wi-Fi in Settings and leave your games and saves alone. Since 0.8: real spines, labels, box backs and manuals from ScreenScraper, shelves by series, older saves you can bring back, and menus in ten languages. Try it in the [browser demo](https://pocketui.xyz/try).
+- **20+ handhelds and Android.** Anbernic (RG35XX, RG28XX, RG34XX, RG40XX, RG CubeXX, RG-SP), Retroid Pocket (Mini V2; 5, Flip 2, 6, Nova and Classic as a beta), AYN Odin 2 (Mini, Odin 2, Portal), TrimUI Brick from a card of its own, no flashing (Smart Pro and Brick Pro experimental), R36S, R36XX and Powkiddy handhelds as a beta, dArkOS handhelds through Ports, and an app for Android handhelds.
+- **Easy to live with.** Send games from your phone with a QR code; updates come over Wi-Fi in Settings and leave your games and saves alone. Since 0.8: real spines, labels, box backs and manuals from ScreenScraper, shelves by series, and menus in ten languages. New in 0.9: rooms from the 80s, 90s and 2000s behind the shelf, Your year on your own shelf, RetroAchievements as cups, RomM sending games and carrying your Continue to your other handheld, and DS 3D at twice the resolution on Snapdragon handhelds. Try it in the [browser demo](https://pocketui.xyz/try).
 
-→ [pocketui.xyz](https://pocketui.xyz) · [pocket-ui](https://github.com/robbyczgw-cla/pocket-ui) · [demo](https://pocketui.xyz/try) · [0.8.2 release](https://github.com/robbyczgw-cla/pocket-ui/releases/tag/v0.8.2)
+→ [pocketui.xyz](https://pocketui.xyz) · [pocket-ui](https://github.com/robbyczgw-cla/pocket-ui) · [demo](https://pocketui.xyz/try) · [0.9.1 release](https://github.com/robbyczgw-cla/pocket-ui/releases/tag/v0.9.1)
 
 ### 🧩 [Hermes](https://github.com/NousResearch/hermes-agent)
 
@@ -37,14 +37,14 @@ I build `pocket-ui`, a cozy frontend with its own player for retro handhelds, an
 
 **Search with sources, an app you act in, and answer cards for Hermes Agent.** Open source, MIT.
 
-- **[Web Search Plus](https://websearchplus.xyz)** 5.1.10, 452★. The original links and the cleaned page, never a generated answer, with a receipt for every source. 15 search and 9 extract providers; also runs in Grok Build (submitted), NanoClaw, OpenClaw and any MCP client.
+- **[Web Search Plus](https://websearchplus.xyz)** 5.1.10, 453★. The original links and the cleaned page, never a generated answer, with a receipt for every source. 15 search and 9 extract providers; also runs in Grok Build (submitted), NanoClaw, OpenClaw and any MCP client.
 - **[HUI+ · Hermes UI+](https://hermesui.xyz)** 0.3.1, alpha. A chat app for your own Hermes on Android, web (PWA), macOS and Linux: tick, choose, compare and approve right inside the answer. Unofficial.
-- **[HUI+ Cards](https://github.com/robbyczgw-cla/hermes-ui-cards)** 0.1.0 (7 Nov). Hermes asks with a card, you tap, your answer is the next message. 17 card types, Desktop and Webapp, text fallback elsewhere. Needs Hermes 0.22.6 or newer.
+- **[HUI+ Cards](https://github.com/robbyczgw-cla/hermes-ui-cards)** 0.1.1 (25 Nov). Hermes asks with a card, you tap, your answer is the next message. 17 card types, Desktop and Webapp, text fallback elsewhere. Needs Hermes 0.22.6 or newer.
 
 ```bash
 hermes plugins install web-search-plus --enable                       # Hermes, official plugin catalog
 hermes plugins install robbyczgw-cla/hermes-ui-cards --enable         # answer cards
-uvx --from web-search-plus-mcp==5.1.8 web-search-plus-mcp             # Web Search Plus for any MCP client
+uvx --from web-search-plus-mcp==5.1.9 web-search-plus-mcp             # Web Search Plus for any MCP client
 ```
 
 → [hermes-web-search-plus](https://github.com/robbyczgw-cla/hermes-web-search-plus) · [web-search-plus-mcp](https://github.com/robbyczgw-cla/web-search-plus-mcp) · [OpenClaw plugin](https://github.com/robbyczgw-cla/web-search-plus-plugin) · [NanoClaw](https://github.com/robbyczgw-cla/nanoclaw-web-search-plus) · [hermes-ui-plus](https://github.com/robbyczgw-cla/hermes-ui-plus) · [hermes-ui-cards](https://github.com/robbyczgw-cla/hermes-ui-cards)
@@ -82,9 +82,9 @@ Also: [personas](https://github.com/robbyczgw-cla/clawdbot-personas), [agent-chr
 
 - **Mac** · Activity+ 0.5.0: your other Macs and servers, and what slowed the Mac down while you were away
 - **Android** · Activity+ 0.6.4: today at a glance, also on phones with hundreds of apps
-- **Handheld** · [`pocket-ui`](https://pocketui.xyz) 0.8.2: real boxes from ScreenScraper, shelves by series, 20+ handhelds and Android
-- **Agents** · Web Search Plus 5.1 (452★)
-- **Hermes** · HUI+ 0.3.1: bots on one timeline · HUI+ Cards 0.1.0: interactive answer cards
+- **Handheld** · [`pocket-ui`](https://pocketui.xyz) 0.9.1: era rooms, Your year, RomM sends games and your Continue across handhelds, 20+ handhelds and Android
+- **Agents** · Web Search Plus 5.1 (453★)
+- **Hermes** · HUI+ 0.3.1: bots on one timeline · HUI+ Cards 0.1.1: interactive answer cards
 
 **Stack:** Rust · Go · Python · TypeScript · React / React Native · Tauri · Node · Vite · Expo · SQLite · Docker / Colima · MCP
 

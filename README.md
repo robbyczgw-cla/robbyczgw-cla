@@ -53,11 +53,11 @@ uvx --from web-search-plus-mcp==5.1.9 web-search-plus-mcp             # Web Sear
 
 ### 📊 [Activity+](https://activityplus.xyz) · flagship
 
-A system monitor that names the app responsible, keeps 30 days of history and answers "why is my Mac slow?" with a finding and a fix button. Agents get the same data through a read-only MCP server with 19 tools. Mac: Swift, MIT, notarized, `brew install robbyczgw-cla/tap/activity-plus`. No account, no analytics.
+A system monitor that names the app responsible, keeps 30 days of history and answers "why is my Mac slow?" with a finding and a fix button. Agents get the same data through a read-only MCP server with 24 tools. Mac 0.6.0 runs on Apple silicon and Intel and adds any sensor in the menu bar, data per Wi-Fi network, a USB/Thunderbolt map and a dashboard in the browser. Swift, MIT, notarized, `brew install robbyczgw-cla/tap/activity-plus`. No account, no analytics.
 
-**Android** tells you which app drains the battery or keeps the phone awake at night. 0.6.4 (7 Nov) makes "who woke the phone" work on phones with hundreds of apps and leaves out impossible battery values from odd phones; the card says how many apps are missing. No internet permission.
+**Android** tells you which app drains the battery or keeps the phone awake at night. 0.7.0 (10 Dec) gives every app a report card from A to F against your other apps, shows who interrupts you with sounds and pop-ups (never the message content) and marks app updates, heat and crashes on the history chart. No internet permission.
 
-→ [Mac 0.5.0](https://github.com/robbyczgw-cla/activity-plus/releases/tag/v0.5.0) · [Android 0.6.4](https://github.com/robbyczgw-cla/activity-plus-android/releases/tag/v0.6.4) · [activity-plus](https://github.com/robbyczgw-cla/activity-plus) · [activity-plus-android](https://github.com/robbyczgw-cla/activity-plus-android) · [1-minute film](https://activityplus.xyz/assets/video/activityplus-trailer.mp4)
+→ [Mac 0.6.0](https://github.com/robbyczgw-cla/activity-plus/releases/tag/v0.6.0) · [Android 0.7.0](https://github.com/robbyczgw-cla/activity-plus-android/releases/tag/v0.7.0) · [activity-plus](https://github.com/robbyczgw-cla/activity-plus) · [activity-plus-android](https://github.com/robbyczgw-cla/activity-plus-android) · [1-minute film](https://activityplus.xyz/assets/video/activityplus-trailer.mp4)
 
 ### 🌙 Skills
 
@@ -80,8 +80,8 @@ Also: [personas](https://github.com/robbyczgw-cla/clawdbot-personas), [agent-chr
 
 ## Now
 
-- **Mac** · Activity+ 0.5.0: your other Macs and servers, and what slowed the Mac down while you were away
-- **Android** · Activity+ 0.6.4: today at a glance, also on phones with hundreds of apps
+- **Mac** · Activity+ 0.6.0: now on Intel Macs too, any sensor in the menu bar, a dashboard in the browser
+- **Android** · Activity+ 0.7.0: a report card for every app, who interrupts you
 - **Handheld** · [`pocket-ui`](https://pocketui.xyz) 0.9.1: era rooms, Your year, RomM sends games and your Continue across handhelds, 20+ handhelds and Android
 - **Agents** · Web Search Plus 5.1 (453★)
 - **Hermes** · HUI+ 0.3.1: bots on one timeline · HUI+ Cards 0.1.1: interactive answer cards

@@ -2,7 +2,7 @@
 
 I build **[pocket-ui](https://pocketui.xyz)** and tools for **[Hermes Agent](https://github.com/NousResearch/hermes-agent)**. I also make **[Activity+](https://activityplus.xyz)** to find out which app slowed down my Mac or kept my phone awake.
 
-[My website](https://robbyczesany.com) · [60-second reel](https://robbyczesany.com/#reel) · [Email me](mailto:robby@robbyczesany.com)
+[My website](https://robbyczesany.com) · [30-second reel](https://robbyczesany.com/#reel) · [Email me](mailto:robby@robbyczesany.com)
 
 <p align="center">
   <a href="https://pocketui.xyz/try"><img width="49%" src="assets/pocket-ui-shelf-080.webp" alt="Try pocket-ui in your browser. The TrimUI Brick shelf shows Breath of Fire II and the spines of other Super Nintendo games."></a>

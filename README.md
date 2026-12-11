@@ -1,91 +1,91 @@
-<p align="center">
-  <a href="https://robbyczesany.com"><img src="assets/banner.svg" alt="Robby Czesany · Agentic engineer. I build pocket-ui, a cozy frontend for retro handhelds, and tools for Hermes Agent." width="100%"></a>
-</p>
+<a href="https://robbyczesany.com"><img src="assets/banner.svg" width="100%" alt="Robby Czesany · Agentic engineer in Graz, Austria"></a>
+
+I build **[pocket-ui](https://pocketui.xyz)** and tools for **[Hermes Agent](https://github.com/NousResearch/hermes-agent)**. I also make **[Activity+](https://activityplus.xyz)** to find out which app slowed down my Mac or kept my phone awake.
+
+[My website](https://robbyczesany.com) · [60-second reel](https://robbyczesany.com/#reel) · [Email me](mailto:robby@robbyczesany.com)
 
 <p align="center">
-  <a href="https://robbyczesany.com"><img alt="robbyczesany.com" src="https://img.shields.io/badge/robbyczesany.com-090d0c?style=flat-square"></a>
-  <a href="https://websearchplus.xyz"><img alt="websearchplus.xyz" src="https://img.shields.io/badge/websearchplus.xyz-070d0c?style=flat-square"></a>
-  <a href="https://activityplus.xyz"><img alt="activityplus.xyz" src="https://img.shields.io/badge/activityplus.xyz-070d0c?style=flat-square"></a>
-  <a href="https://hermesui.xyz"><img alt="hermesui.xyz" src="https://img.shields.io/badge/hermesui.xyz-070d0c?style=flat-square"></a>
-  <a href="https://pocketui.xyz"><img alt="pocketui.xyz" src="https://img.shields.io/badge/pocketui.xyz-070d0c?style=flat-square"></a>
-  <a href="mailto:robby@robbyczesany.com"><img alt="robby@robbyczesany.com" src="https://img.shields.io/badge/robby@robbyczesany.com-090d0c?style=flat-square"></a>
+  <a href="https://pocketui.xyz/try"><img width="49%" src="assets/pocket-ui-shelf-080.webp" alt="Try pocket-ui in your browser. The TrimUI Brick shelf shows Breath of Fire II and the spines of other Super Nintendo games."></a>
+  <a href="https://hermesui.xyz"><img width="49%" src="assets/hermes-approval.webp" alt="Explore Hermes UI+. An approval card on a phone shows a command, its purpose and the options to allow or deny it."></a>
 </p>
 
-| **453★** | **95k+** | **20+** |
-| :-- | :-- | :-- |
-| web-search-plus for Hermes (2026-12-09) | ClawHub skill downloads (2026-12-09) | handhelds supported by `pocket-ui`, plus Android (2026-12-09) |
+## [pocket-ui](https://github.com/robbyczgw-cla/pocket-ui)
 
-I build `pocket-ui`, a cozy frontend with its own player for retro handhelds, and tools for [Hermes Agent](https://github.com/NousResearch/hermes-agent): Web Search Plus, the HUI+ app and HUI+ Cards. Plus Activity+, which tells you what your Mac and phone are really doing.
+Pick a game from the shelf, press **A** and carry on where you left off. I built a retro handheld OS with its own player so the same pause menu works from Game Boy to GameCube. It runs on **20+ handhelds**, with a separate app for Android.
 
-## Main projects
+[Try the browser demo](https://pocketui.xyz/try) · [Find your handheld](https://pocketui.xyz/install) · [Latest release](https://github.com/robbyczgw-cla/pocket-ui/releases/latest)
 
-### 🎮 [`pocket-ui`](https://pocketui.xyz)
+<details>
+<summary>Inside the shelf</summary>
 
-<a href="https://pocketui.xyz"><img src="assets/pocket-ui-shelf-080.webp" alt="The pocket-ui shelf on the TrimUI Brick: Super Nintendo games with their real spines from ScreenScraper, Breath of Fire II picked out with its big cover on top" width="560"></a>
+- Pull out a box to see the back cover or flip through the manual. ScreenScraper supplies the artwork, labels and spines.
+- Send games from your phone with a QR code. With RomM, you can start on one handheld and continue on another.
+- Updates over Wi-Fi keep your games and saves. No account or ads. You can [turn off the anonymous device count](https://pocketui.xyz/legal#app-online).
 
-**A cozy frontend with its own player for retro handhelds.** Free and open source (GPLv2, Rust), no account, no ads, only an anonymous device count you can switch off.
+Written in Rust and released under GPLv2.
 
-- **Every game in its real box.** One shelf, press A and you are playing, right where you left off. One pause menu from Game Boy to GameCube, with saves that come with pictures.
-- **20+ handhelds and Android.** Anbernic (RG35XX, RG28XX, RG34XX, RG40XX, RG CubeXX, RG-SP), Retroid Pocket (Mini V2; 5, Flip 2, 6, Nova and Classic as a beta), AYN Odin 2 (Mini, Odin 2, Portal), TrimUI Brick from a card of its own, no flashing (Smart Pro and Brick Pro experimental), R36S, R36XX and Powkiddy handhelds as a beta, dArkOS handhelds through Ports, and an app for Android handhelds.
-- **Easy to live with.** Send games from your phone with a QR code; updates come over Wi-Fi in Settings and leave your games and saves alone. Since 0.8: real spines, labels, box backs and manuals from ScreenScraper, shelves by series, and menus in ten languages. New in 0.9: rooms from the 80s, 90s and 2000s behind the shelf, Your year on your own shelf, RetroAchievements as cups, RomM sending games and carrying your Continue to your other handheld, and DS 3D at twice the resolution on Snapdragon handhelds. Try it in the [browser demo](https://pocketui.xyz/try).
+</details>
 
-→ [pocketui.xyz](https://pocketui.xyz) · [pocket-ui](https://github.com/robbyczgw-cla/pocket-ui) · [demo](https://pocketui.xyz/try) · [0.9.1 release](https://github.com/robbyczgw-cla/pocket-ui/releases/tag/v0.9.1)
+## Tools for Hermes Agent
 
-### 🧩 [Hermes](https://github.com/NousResearch/hermes-agent)
+- **[Web Search Plus](https://websearchplus.xyz)** returns the original links and cleaned page text. Follow a claim back to the exact page the agent read.
+- **[Hermes UI+](https://hermesui.xyz)** connects to your own Hermes server. Compare options or approve the next command from your phone, browser or desktop.
+- **[HUI+ Cards](https://github.com/robbyczgw-cla/hermes-ui-cards)** lets Hermes ask a question with an interactive card. Tap an answer to send it as your next message. Clients without cards get plain text.
 
-<a href="https://hermesui.xyz"><img src="https://raw.githubusercontent.com/robbyczgw-cla/hermes-ui-plus/main/docs/images/hero.jpg" alt="HUI+ on a phone: an approval card shows the command Hermes wants to run, its reason and an estimated risk, with Allow once, For this task, Always allow and Deny" width="560"></a>
+<details>
+<summary>Install the Hermes plugins or run Web Search Plus over MCP</summary>
 
-**Search with sources, an app you act in, and answer cards for Hermes Agent.** Open source, MIT.
-
-- **[Web Search Plus](https://websearchplus.xyz)** 5.1.10, 453★. The original links and the cleaned page, never a generated answer, with a receipt for every source. 15 search and 9 extract providers; also runs in Grok Build (submitted), NanoClaw, OpenClaw and any MCP client.
-- **[HUI+ · Hermes UI+](https://hermesui.xyz)** 0.3.1, alpha. A chat app for your own Hermes on Android, web (PWA), macOS and Linux: tick, choose, compare and approve right inside the answer. Unofficial.
-- **[HUI+ Cards](https://github.com/robbyczgw-cla/hermes-ui-cards)** 0.1.1 (25 Nov). Hermes asks with a card, you tap, your answer is the next message. 17 card types, Desktop and Webapp, text fallback elsewhere. Needs Hermes 0.22.6 or newer.
+For Hermes Agent, install either plugin from the terminal.
 
 ```bash
-hermes plugins install web-search-plus --enable                       # Hermes, official plugin catalog
-hermes plugins install robbyczgw-cla/hermes-ui-cards --enable         # answer cards
-uvx --from web-search-plus-mcp==5.1.9 web-search-plus-mcp             # Web Search Plus for any MCP client
+hermes plugins install web-search-plus --enable
+hermes plugins install robbyczgw-cla/hermes-ui-cards --enable
 ```
 
-→ [hermes-web-search-plus](https://github.com/robbyczgw-cla/hermes-web-search-plus) · [web-search-plus-mcp](https://github.com/robbyczgw-cla/web-search-plus-mcp) · [OpenClaw plugin](https://github.com/robbyczgw-cla/web-search-plus-plugin) · [NanoClaw](https://github.com/robbyczgw-cla/nanoclaw-web-search-plus) · [hermes-ui-plus](https://github.com/robbyczgw-cla/hermes-ui-plus) · [hermes-ui-cards](https://github.com/robbyczgw-cla/hermes-ui-cards)
+HUI+ Cards needs Hermes 0.22.6 or newer. For an MCP client, run the standalone search server.
 
-## More work
+```bash
+uvx --from web-search-plus-mcp==5.1.9 web-search-plus-mcp
+```
 
-### 📊 [Activity+](https://activityplus.xyz) · flagship
+[Search source](https://github.com/robbyczgw-cla/hermes-web-search-plus) · [HUI+ source](https://github.com/robbyczgw-cla/hermes-ui-plus) · [MCP](https://github.com/robbyczgw-cla/web-search-plus-mcp) · [OpenClaw](https://github.com/robbyczgw-cla/web-search-plus-plugin) · [NanoClaw](https://github.com/robbyczgw-cla/nanoclaw-web-search-plus)
 
-A system monitor that names the app responsible, keeps 30 days of history and answers "why is my Mac slow?" with a finding and a fix button. Agents get the same data through a read-only MCP server with 24 tools. Mac 0.6.0 runs on Apple silicon and Intel and adds any sensor in the menu bar, data per Wi-Fi network, a USB/Thunderbolt map and a dashboard in the browser. Swift, MIT, notarized, `brew install robbyczgw-cla/tap/activity-plus`. No account, no analytics.
+</details>
 
-**Android** tells you which app drains the battery or keeps the phone awake at night. 0.7.0 (10 Dec) gives every app a report card from A to F against your other apps, shows who interrupts you with sounds and pop-ups (never the message content) and marks app updates, heat and crashes on the history chart. No internet permission.
+## [Activity+](https://activityplus.xyz)
 
-→ [Mac 0.6.0](https://github.com/robbyczgw-cla/activity-plus/releases/tag/v0.6.0) · [Android 0.7.0](https://github.com/robbyczgw-cla/activity-plus-android/releases/tag/v0.7.0) · [activity-plus](https://github.com/robbyczgw-cla/activity-plus) · [activity-plus-android](https://github.com/robbyczgw-cla/activity-plus-android) · [1-minute film](https://activityplus.xyz/assets/video/activityplus-trailer.mp4)
+**[Mac](https://github.com/robbyczgw-cla/activity-plus)** keeps 30 days of history so you can trace a slowdown even after the app has quit. Check a sensor in the menu bar, open the browser dashboard or query the read-only MCP server. Works on Apple silicon and Intel.
 
-### 🌙 Skills
+```bash
+brew install robbyczgw-cla/tap/activity-plus
+```
 
-Skills that watch, remember and propose. Nothing lands until you approve it.
+**[Android](https://github.com/robbyczgw-cla/activity-plus-android)** shows which apps drained your battery or woke you up. Match a spike in the chart to an update, a crash or a hot phone. The app needs no internet permission.
+
+[Watch the film](https://activityplus.xyz/assets/video/activityplus-trailer.mp4) · [Mac releases](https://github.com/robbyczgw-cla/activity-plus/releases) · [Android releases](https://github.com/robbyczgw-cla/activity-plus-android/releases)
+
+## Agent skills
 
 | Skill | What it does |
 | :-- | :-- |
-| [lucid-dreamer](https://clawhub.ai/robbyczgw-cla/lucid-dreamer) | Reviews agent memory every night, finds patterns, proposes changes |
-| [skillminer](https://clawhub.ai/robbyczgw-cla/skillminer) | Finds work that keeps repeating and drafts a skill for it; never activates itself |
-| [topic-monitor](https://clawhub.ai/robbyczgw-cla/topic-monitor) | Watches topics on a schedule and scores each item; in [DigitalOcean's OpenClaw skills guide](https://www.digitalocean.com/resources/articles/what-are-openclaw-skills) |
-| [roundtable](https://clawhub.ai/robbyczgw-cla/roundtable) | Runs three agents in parallel and makes them cross-examine each other |
+| [lucid-dreamer](https://clawhub.ai/robbyczgw-cla/lucid-dreamer) | Reviews agent memory overnight and proposes edits for you to approve. |
+| [skillminer](https://clawhub.ai/robbyczgw-cla/skillminer) | Spots recurring tasks and drafts a reusable skill for review. |
+| [topic-monitor](https://clawhub.ai/robbyczgw-cla/topic-monitor) | Checks topics on a schedule and ranks what it finds. |
+| [roundtable](https://clawhub.ai/robbyczgw-cla/roundtable) | Runs three agents in parallel and has them question each other’s answers. |
 
-Also: [personas](https://github.com/robbyczgw-cla/clawdbot-personas), [agent-chronicle](https://clawhub.ai/robbyczgw-cla/agent-chronicle), [OpenCami](https://github.com/robbyczgw-cla/opencami) (web client for OpenClaw).
+[Personas](https://github.com/robbyczgw-cla/clawdbot-personas) · [Agent Chronicle](https://clawhub.ai/robbyczgw-cla/agent-chronicle) · [OpenCami](https://github.com/robbyczgw-cla/opencami)
 
-## Upstream
+<details>
+<summary>Contributions and project numbers</summary>
 
-- **Nous Research:** web-search-plus in the [Hermes plugin catalog](https://hermes-agent.nousresearch.com/docs/plugins); co-author of the [prompt-cache fix](https://github.com/NousResearch/hermes-plugin-claude-subscription-directsdk/commit/d032bed) in the Claude subscription plugin
-- **OpenClaw:** 19 merged PRs in core: Telegram, Discord, sessions, formatting, OpenRouter thinking
-- **Lists:** [awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills), [awesome-hermes-agent](https://github.com/0xNyk/awesome-hermes-agent)
+- Web Search Plus is in the [Hermes plugin catalog](https://hermes-agent.nousresearch.com/docs/plugins). I also co-authored a [prompt cache fix](https://github.com/NousResearch/hermes-plugin-claude-subscription-directsdk/commit/d032bed) for the Claude subscription plugin.
+- My 19 merged PRs in OpenClaw core cover Telegram, Discord, sessions, formatting and OpenRouter.
+- You can find my skills in [DigitalOcean’s OpenClaw guide](https://www.digitalocean.com/resources/articles/what-are-openclaw-skills), [awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) and [awesome-hermes-agent](https://github.com/0xNyk/awesome-hermes-agent).
 
-## Now
+As of 9 December 2026, [Web Search Plus](https://github.com/robbyczgw-cla/hermes-web-search-plus) had **453 GitHub stars** and my skills had **95k+ downloads on ClawHub**.
 
-- **Mac** · Activity+ 0.6.0: now on Intel Macs too, any sensor in the menu bar, a dashboard in the browser
-- **Android** · Activity+ 0.7.0: a report card for every app, who interrupts you
-- **Handheld** · [`pocket-ui`](https://pocketui.xyz) 0.9.1: era rooms, Your year, RomM sends games and your Continue across handhelds, 20+ handhelds and Android
-- **Agents** · Web Search Plus 5.1 (453★)
-- **Hermes** · HUI+ 0.3.1: bots on one timeline · HUI+ Cards 0.1.1: interactive answer cards
+</details>
 
-**Stack:** Rust · Go · Python · TypeScript · React / React Native · Tauri · Node · Vite · Expo · SQLite · Docker / Colima · MCP
+---
 
-<sub>Graz, Austria (CET) · open to agent-infrastructure work: robby@robbyczesany.com</sub>
+I’m based in Graz, Austria, and open to work on agent infrastructure. [robby@robbyczesany.com](mailto:robby@robbyczesany.com)

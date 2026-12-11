@@ -1,44 +1,144 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="t d">
-  <title id="t">Robby Czesany · Agentic engineer</title>
-  <desc id="d">I build pocket-ui, a cozy frontend for retro handhelds, and tools for Hermes Agent. Plus Activity+ for your Mac and phone.</desc>
-  <defs>
-    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#e4ede7" opacity=".08"/></pattern>
-    <radialGradient id="glowA" cx="85%" cy="0%" r="60%"><stop offset="0" stop-color="#b9f26a" stop-opacity=".16"/><stop offset="1" stop-color="#b9f26a" stop-opacity="0"/></radialGradient>
-    <radialGradient id="glowB" cx="0%" cy="100%" r="55%"><stop offset="0" stop-color="#ffb86b" stop-opacity=".10"/><stop offset="1" stop-color="#ffb86b" stop-opacity="0"/></radialGradient>
-    <linearGradient id="hl" x1="0" x2="1"><stop offset="0" stop-color="#b9f26a"/><stop offset="1" stop-color="#ffb86b"/></linearGradient>
-    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-  </defs>
-  <rect width="1200" height="320" rx="14" fill="#090d0c"/>
-  <rect width="1200" height="320" rx="14" fill="url(#dots)"/>
-  <rect width="1200" height="320" rx="14" fill="url(#glowA)"/>
-  <rect width="1200" height="320" rx="14" fill="url(#glowB)"/>
-  <g stroke="#b9f26a" stroke-opacity=".8" fill="none">
-    <path d="M24 44V24H44M1156 24H1176V44M24 276V296H44M1156 296H1176V276"/>
-  </g>
-  <text x="64" y="74" fill="#ffb86b" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" letter-spacing="2.5">01 · AGENTIC ENGINEER · GRAZ, AUSTRIA</text>
-  <text x="62" y="146" fill="#e4ede7" font-family="Georgia,'Times New Roman',serif" font-size="66" letter-spacing="-2">Robby Czesany</text>
-  <text x="64" y="200" fill="#a3b2aa" font-family="Georgia,'Times New Roman',serif" font-size="25">I build <tspan fill="url(#hl)" font-style="italic">pocket-ui, a cozy frontend for retro handhelds,</tspan></text>
-  <text x="64" y="232" fill="#a3b2aa" font-family="Georgia,'Times New Roman',serif" font-size="25">and tools for Hermes Agent. Plus Activity+ for your Mac and phone.</text>
-  <text x="64" y="274" fill="#7f8f87" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" letter-spacing="1">now: activity+ 0.6.0 · android 0.7.0 · pocket-ui 0.9.1 · web search plus 453★</text>
-  <g transform="translate(975 160)" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#b9f26a">
-    <g fill="none" stroke="#b9f26a">
-      <path d="M-150 0H150M0 -150V150" stroke-opacity=".25"/>
-      <circle r="128" stroke-opacity=".5"/>
-      <circle r="118" stroke-opacity=".6" stroke-dasharray="1 7"/>
-      <circle r="100" stroke-opacity=".7"/>
-      <circle r="62" stroke-opacity=".6"/>
-      <g filter="url(#glow)">
-        <circle r="100" stroke-width="7" stroke-dasharray="380 1000" transform="rotate(-90)">
-          <animate attributeName="stroke-dasharray" values="0 1000;628 1000;628 1000" keyTimes="0;.7;1" dur="6s" repeatCount="indefinite"/>
-        </circle>
-      </g>
-      <path d="M-14 -10 0 0-14 10M4 10H22" stroke-width="3" filter="url(#glow)"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 356" width="1200" height="356" role="img" aria-labelledby="t d">
+  <title id="t">Robby Czesany</title>
+  <desc id="d">Agentic engineer in Graz, Austria. A pixel art handheld shows the sun setting over the Alps.</desc>
+  <style>
+    .paper { fill: #f6ecd6 }
+    .name { color: #2a1d14 }
+    .tag { color: #a13e16 }
+    @media (prefers-color-scheme: dark) {
+      .paper { fill: #1b1411 }
+      .name { color: #fbf1de }
+      .tag { color: #f2b04a }
+    }
+  </style>
+  <path class="paper" d="M8 0h1184v8h8v340h-8v8H8v-8H0V8h8Z"/>
+  <!-- Lettering outlined from Departure Mono (SIL OFL 1.1) -->
+  <g class="name">
+    <!-- Robby Czesany -->
+    <g transform="translate(60 181) scale(0.136264 -0.136264)" fill="currentColor">
+      <path transform="translate(0)" d="M50 400V0H100V150H200V100H250V200H100V350H250V400ZM250 350V200H300V350ZM250 100V0H300V100Z"/>
+      <path transform="translate(350)" d="M100 300V250H250V300ZM250 250V50H300V250ZM50 250V50H100V250ZM100 50V0H250V50Z"/>
+      <path transform="translate(700)" d="M50 400V0H100V50H150V100H100V200H150V250H100V400ZM150 50V0H250V50ZM250 250V50H300V250ZM150 300V250H250V300Z"/>
+      <path transform="translate(1050)" d="M50 400V0H100V50H150V100H100V200H150V250H100V400ZM150 50V0H250V50ZM250 250V50H300V250ZM150 300V250H250V300Z"/>
+      <path transform="translate(1400)" d="M50 300V150H100V300ZM250 300V150H300V300ZM150 50V-50H200V50ZM150 -50H50V-100H150ZM200 150V50H250V150ZM100 150V50H150V150Z"/>
+      <path transform="translate(2100)" d="M50 350V50H100V350ZM100 50V0H250V50ZM250 100V50H300V100ZM100 400V350H250V400ZM250 350V300H300V350Z"/>
+      <path transform="translate(2450)" d="M50 300V250H200V200H250V250H300V300ZM150 200V150H200V200ZM100 150V100H150V150ZM50 100V0H300V50H100V100Z"/>
+      <path transform="translate(2800)" d="M100 300V250H250V300ZM50 250V50H100V150H300V250H250V200H100V250ZM100 50V0H250V50ZM250 100V50H300V100Z"/>
+      <path transform="translate(3150)" d="M250 50H100V0H250ZM100 50V100H50V50ZM250 300H100V250H250ZM50 250V200H100V250ZM100 200V150H250V200ZM250 150V50H300V150ZM250 250V200H300V250Z"/>
+      <path transform="translate(3500)" d="M50 150V50H100V150ZM100 50V0H200V50ZM200 100V50H250V0H300V250H250V200H100V150H250V100ZM100 300V250H250V300Z"/>
+      <path transform="translate(3850)" d="M50 300V0H100V200H150V250H100V300ZM150 300V250H250V300ZM250 250V0H300V250Z"/>
+      <path transform="translate(4200)" d="M50 300V150H100V300ZM250 300V150H300V300ZM150 50V-50H200V50ZM150 -50H50V-100H150ZM200 150V50H250V150ZM100 150V50H150V150Z"/>
     </g>
-    <g fill="#090d0c" stroke="#b9f26a"><circle cx="0" cy="-128" r="4"/><circle cx="122" cy="-40" r="4"/><circle cx="75" cy="104" r="4"/><circle cx="-75" cy="104" r="4"/><circle cx="-122" cy="-40" r="4"/></g>
-    <text x="0" y="-138" text-anchor="middle">01 MAC</text>
-    <text x="132" y="-44">02 ANDROID</text>
-    <text x="84" y="124">03 HANDHELD</text>
-    <text x="-84" y="124" text-anchor="end">04 AGENTS</text>
-    <text x="-132" y="-44" text-anchor="end">05 HERMES</text>
+  </g>
+  <g class="tag">
+    <!-- Agentic engineer · Graz, Austria -->
+    <g transform="translate(62 240) scale(0.052232 -0.052232)" fill="currentColor">
+      <path transform="translate(0)" d="M50 300V0H100V150H250V0H300V300H250V200H100V300ZM150 400V350H200V400ZM100 350V300H150V350ZM200 350V300H250V350Z"/>
+      <path transform="translate(350)" d="M100 300V250H200V300ZM50 250V50H100V250ZM100 50V0H200V50ZM100 -50V-100H250V-50ZM200 100V50H250V-50H300V300H250V250H200V200H250V100Z"/>
+      <path transform="translate(700)" d="M100 300V250H250V300ZM50 250V50H100V150H300V250H250V200H100V250ZM100 50V0H250V50ZM250 100V50H300V100Z"/>
+      <path transform="translate(1050)" d="M50 300V0H100V200H150V250H100V300ZM150 300V250H250V300ZM250 250V0H300V250Z"/>
+      <path transform="translate(1400)" d="M100 400V300H50V250H100V50H150V250H300V300H150V400ZM150 50V0H250V50ZM250 100V50H300V100Z"/>
+      <path transform="translate(1750)" d="M150 250V50H50V0H300V50H200V300H50V250ZM150 400V350H200V400Z"/>
+      <path transform="translate(2100)" d="M100 300V250H250V300ZM50 250V50H100V250ZM100 50V0H250V50ZM250 250V200H300V250ZM250 100V50H300V100Z"/>
+      <path transform="translate(2800)" d="M100 300V250H250V300ZM50 250V50H100V150H300V250H250V200H100V250ZM100 50V0H250V50ZM250 100V50H300V100Z"/>
+      <path transform="translate(3150)" d="M50 300V0H100V200H150V250H100V300ZM150 300V250H250V300ZM250 250V0H300V250Z"/>
+      <path transform="translate(3500)" d="M100 300V250H200V300ZM50 250V50H100V250ZM100 50V0H200V50ZM100 -50V-100H250V-50ZM200 100V50H250V-50H300V300H250V250H200V200H250V100Z"/>
+      <path transform="translate(3850)" d="M150 250V50H50V0H300V50H200V300H50V250ZM150 400V350H200V400Z"/>
+      <path transform="translate(4200)" d="M50 300V0H100V200H150V250H100V300ZM150 300V250H250V300ZM250 250V0H300V250Z"/>
+      <path transform="translate(4550)" d="M100 300V250H250V300ZM50 250V50H100V150H300V250H250V200H100V250ZM100 50V0H250V50ZM250 100V50H300V100Z"/>
+      <path transform="translate(4900)" d="M100 300V250H250V300ZM50 250V50H100V150H300V250H250V200H100V250ZM100 50V0H250V50ZM250 100V50H300V100Z"/>
+      <path transform="translate(5250)" d="M150 300H50V250H100V50H50V0H250V50H150V200H200V250H150ZM300 300H200V250H300Z"/>
+      <path transform="translate(5950)" d="M150 250V150H200V250Z"/>
+      <path transform="translate(6650)" d="M50 350V50H100V350ZM100 50V0H250V50ZM250 150V50H300V200H200V150ZM100 400V350H250V400ZM250 350V300H300V350Z"/>
+      <path transform="translate(7000)" d="M150 300H50V250H100V50H50V0H250V50H150V200H200V250H150ZM300 300H200V250H300Z"/>
+      <path transform="translate(7350)" d="M50 150V50H100V150ZM100 50V0H200V50ZM200 100V50H250V0H300V250H250V200H100V150H250V100ZM100 300V250H250V300Z"/>
+      <path transform="translate(7700)" d="M50 300V250H200V200H250V250H300V300ZM150 200V150H200V200ZM100 150V100H150V150ZM50 100V0H300V50H100V100Z"/>
+      <path transform="translate(8050)" d="M150 100V0H200V100ZM100 0V-50H150V0Z"/>
+      <path transform="translate(8750)" d="M50 300V0H100V150H250V0H300V300H250V200H100V300ZM150 400V350H200V400ZM100 350V300H150V350ZM200 350V300H250V350Z"/>
+      <path transform="translate(9100)" d="M50 300V50H100V300ZM100 50V0H200V50ZM250 300V100H200V50H250V0H300V300Z"/>
+      <path transform="translate(9450)" d="M250 50H100V0H250ZM100 50V100H50V50ZM250 300H100V250H250ZM50 250V200H100V250ZM100 200V150H250V200ZM250 150V50H300V150ZM250 250V200H300V250Z"/>
+      <path transform="translate(9800)" d="M100 400V300H50V250H100V50H150V250H300V300H150V400ZM150 50V0H250V50ZM250 100V50H300V100Z"/>
+      <path transform="translate(10150)" d="M150 300H50V250H100V50H50V0H250V50H150V200H200V250H150ZM300 300H200V250H300Z"/>
+      <path transform="translate(10500)" d="M150 250V50H50V0H300V50H200V300H50V250ZM150 400V350H200V400Z"/>
+      <path transform="translate(10850)" d="M50 150V50H100V150ZM100 50V0H200V50ZM200 100V50H250V0H300V250H250V200H100V150H250V100ZM100 300V250H250V300Z"/>
+    </g>
+  </g>
+  <g transform="translate(700 21) scale(2.95)" shape-rendering="crispEdges">
+  <defs>
+    <path id="shell" d="M17 18h126v1h4v2h2v3h2v55h-2v4h-3v2h-4v1H18v-1h-4v-2h-3v-4H9V24h2v-3h2v-2h4Z"/>
+    <path id="spark" d="M0-5h1v3h1v1h1v1h2v1H3v1H2v1H1v3H0V3h-1V2h-1V1h-3V0h3v-1h1v-1h1Z"/>
+    <path id="fir" d="M0 0h1v3h1v2h1v1H2v2h1v1h1v1H2v1h1v2h1v1h1v1H1v3H0v-3h-4v-1h1v-2h1v-2h-1V9h1V7h1V6h-1V5h1V3h1Z"/>
+    <g id="button">
+      <path fill="#30202a" d="M-3-5h6v1h2v2h1v6H5v2H3v1h-6V6h-2V4h-1v-6h1v-2h2Z"/>
+      <path fill="#a03628" d="M-2-4h4v1h2v2h1v3H4v2H2v1h-4V4h-2V2h-1v-3h1v-2h2Z"/>
+      <path fill="#f35d32" d="M-2-4h4v1h2v5H2v1h-4V2h-2v-5h2Z"/>
+      <path fill="#ffb25d" d="M-2-4h4v1h-4v2h-2v-2h2Z"/>
+    </g>
+  </defs>
+
+  <!-- Floating dust and the shadow below the case -->
+  <g fill="#ed8736">
+    <use href="#spark" x="9" y="12"/><use href="#spark" x="143" y="96"/>
+    <use href="#spark" x="123" y="6"/><path d="M154 16h2v2h-2zM21 5h2v2h-2zM9 89h2v2H9z"/>
+  </g>
+  <g fill="#c49863">
+    <use href="#spark" transform="translate(155 76) scale(.65)"/>
+    <use href="#spark" transform="translate(30 94) scale(.65)"/>
+    <path d="M53 9h2v2h-2zM2 32h2v2H2zM151 89h2v2h-2zM135 9h2v2h-2z"/>
+  </g>
+  <path fill="#996544" opacity=".22" d="M39 98h82v1h12v2h-12v1H39v-1H27v-2h12Z"/>
+  <path fill="#8f5838" opacity=".35" d="M48 99h64v2H48z"/>
+
+  <!-- Shoulder buttons, stepped shell and bevels -->
+  <g fill="#2c2023">
+    <path d="M16 20v-4h2v-2h25v2h2v4zM115 20v-4h2v-2h25v2h2v4z"/>
+    <use href="#shell" y="3"/>
+    <use href="#shell"/>
+  </g>
+  <path fill="#8e7468" d="M19 16h23v2H19zM118 16h23v2h-23zM13 78h134v5h-3v2h-3v2H19v-2h-3v-2h-3z"/>
+  <path fill="#c8aa89" d="M18 20h124v1h4v2h2v3h1v52h-2v4h-4v1H17v-1h-4v-4h-2V26h1v-3h2v-2h4Z"/>
+  <path fill="#fff7dc" d="M18 20h124v1h3v2h2v54h-2v2H15v-2h-3V25h2v-2h1v-2h3Z"/>
+  <path fill="#f0ddba" d="M19 23h123v1h3v2h2v50h-2v3h-3v2H18v-1h-3v-2h-1V26h2v-2h3Z"/>
+  <path fill="#ddc59f" d="M14 74h2v2h3v1h122v-1h3v-2h3v4h-2v2h-3v1H18v-1h-3v-2h-1zM14 43h2v-3h3v-2h8v2h3v3h2v10h-2v3h-3v2h-8v-2h-3v-3h-2z"/>
+  <path fill="#fff5da" d="M34 28h92v47H34z"/>
+  <path fill="#aa8d78" d="M36 25h88v2h2v44h-2v2H36v-2h-2V27h2z"/>
+  <path fill="#302229" d="M37 26h86v2h2v43h-2v2H37v-2h-2V28h2z"/>
+  <path fill="#50404a" d="M37 27h86v1H37zM36 28h1v42h-1zM40 69h80v1H40z"/>
+  <path fill="#160f1c" d="M39 30h82v39H39z"/>
+
+  <!-- Last light over the Alps -->
+  <g transform="translate(40 31)">
+    <path fill="#865687" d="M0 0h80v37H0z"/>
+    <path fill="#c5657b" d="M0 3h16V2h9v1h35V2h13v1h7v30H0z"/>
+    <path fill="#ee7760" d="M0 6h29V5h8v1h43v23H0z"/>
+    <path fill="#ff9957" d="M0 10h20V9h24v1h17V9h19v16H0z"/>
+    <path fill="#ffbf66" d="M0 14h37v-1h20v1h23v10H0z"/>
+    <path fill="#ffdd84" d="M0 18h80v6H0zM5 8h6V7h3V6h5v1h3v1h5v1H5zM58 6h4V5h3V4h3v1h2v1h4v1H58zM30 11h7v1h-7z"/>
+    <path fill="#fff6b8" d="M42 8h6v1h2v2h1v2h1v5H38v-5h1v-2h1V9h2zM35 15h13v1H35zM45 12h10v1H45zM25 3h1v1h-1zM55 2h1v1h-1z"/>
+    <path fill="#cc6960" d="M0 20 24 11l6 5 4-2 7 6 7-2 4-3 3 1 11-9 14 9v9H0z"/>
+    <path fill="#88506a" d="m0 12 7 4 11-10 5 5 2-1 13 12 5-2 5 1 14-10 3 2 7-7 8 7v12H0z"/>
+    <path fill="#ffaf72" d="m18 6 5 5 2-1 10 9-9-5 1 3-7-6 1 3-4-4-4 2zM62 11l-2 5-2-1-8 5zM72 6l-2 6-2-1-5 6z"/>
+    <path fill="#593e62" d="m0 11 6 3 5-2 5 5 3-1 10 5 4-1 7 3 10-1 6-3 4 1 8-5 3 1 9-6v17H0Z"/>
+    <path fill="#39304f" d="M0 12l18 10 9 2h26l14-4 13-6v14H0Z"/>
+    <path fill="#f78b59" d="M0 25h80v12H0z"/>
+    <path fill="#ffdb7c" d="M34 25h21v1H34zM40 27h10v1H40zM36 29h10v1H36zM43 31h9v1h-9zM40 33h6v1h-6z"/>
+    <path fill="#b05969" d="M0 26h32v1H0zM0 28h39v1H0zM48 29h32v2H48zM56 26h24v2H56zM0 30h28v1h8v1H0zM0 33h39v1h12v-2h29v5H0Z"/>
+    <g fill="#241f39">
+      <path d="M0 21h7v2h4v2h5v2h4v1h5v2h-8v1h12v2h5v2h11v1h5v-2h6v-2h6v-2h-5v-1h8v-2h4v-2h5v-3h6v15H0Z"/>
+      <use href="#fir" x="4" y="9"/><use href="#fir" x="12" y="14"/>
+      <use href="#fir" x="76" y="10"/><use href="#fir" x="70" y="14"/>
+      <use href="#fir" transform="translate(19 20) scale(.6)"/>
+      <use href="#fir" transform="translate(63 19) scale(.65)"/>
+    </g>
+  </g>
+
+  <!-- Controls -->
+  <path fill="#271e24" d="M20 39h7v6h6v7h-6v6h-7v-6h-6v-7h6z"/>
+  <path fill="#52434a" d="M21 40h5v6h6v4h-6v5h-5v-5h-6v-4h6z"/>
+  <path fill="#897675" d="M21 40h5v1h-5zM15 46h6v1h-6zM26 46h6v1h-6z"/>
+  <path fill="#332734" d="M22 46h3v4h-3z"/>
+  <use href="#button" x="133" y="51"/><use href="#button" x="142" y="42"/>
+  <path fill="#69524b" d="M18 66h2v5h-2zM22 65h2v5h-2zM26 64h2v5h-2zM132 64h2v5h-2zM136 65h2v5h-2zM140 66h2v5h-2zM69 76h8v3h-8zM83 76h8v3h-8zM133 29h7v3h-7z"/>
+  <path fill="#91d885" d="M134 29h5v2h-5z"/>
   </g>
 </svg>

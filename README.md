@@ -45,7 +45,7 @@ hermes plugins install robbyczgw-cla/hermes-ui-cards --enable
 HUI+ Cards needs Hermes 0.22.6 or newer. For an MCP client, run the standalone search server.
 
 ```bash
-uvx --from web-search-plus-mcp==5.1.9 web-search-plus-mcp
+uvx --from web-search-plus-mcp==6.0.0 web-search-plus-mcp
 ```
 
 [Search source](https://github.com/robbyczgw-cla/hermes-web-search-plus) · [HUI+ source](https://github.com/robbyczgw-cla/hermes-ui-plus) · [MCP](https://github.com/robbyczgw-cla/web-search-plus-mcp) · [OpenClaw](https://github.com/robbyczgw-cla/web-search-plus-plugin) · [NanoClaw](https://github.com/robbyczgw-cla/nanoclaw-web-search-plus)
